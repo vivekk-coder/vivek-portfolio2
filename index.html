@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <title>Vivek Portfolio website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: rgb(0, 0, 33);
+            color: white;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* a{
+            color: white;
+        } */
+
+        nav {
+            display: flex;
+            height: 70px;
+            justify-content: space-around;
+            align-items: center;
+            background-color: rgb(11, 11, 66);
+
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 23px;
+            cursor: pointer;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+
+        }
+
+        nav ul li a:hover {
+
+            color: rgb(147, 147, 177);
+            font-size: 1.01rem;
+
+        }
+
+        main hr {
+            border: 0px;
+            height: 1px;
+            background: #2e44a8;
+            margin: 60px 80px;
+        }
+
+        .left {
+            font-size: 20px;
+
+
+        }
+
+        .firstSection {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            margin: 100px 0;
+        }
+
+        .firstSection>div {
+            width: 30%;
+        }
+
+        .leftSection {
+            font-size: 2.5rem;
+            /* margin: 30px 0; */
+
+        }
+        .leftSection .buttons{ 
+            padding: 50px 0;
+        }
+
+        .leftSection .btn {
+            padding: 12px;
+            background-color: #332c8776;
+            color: white;
+            border: 2px solid white;
+            border-radius: 6px;
+        }
+
+        /* .rightSection img {} */
+
+        .purple {
+            color: rgb(171, 131, 209);
+        }
+
+        .text-gray {
+            color: gray;
+        }
+
+        #element {
+            color: rgb(171, 131, 209);
+            ;
+        }
+
+        .secondSection {
+            max-width: 80vw;
+            margin: auto;
+            height: 80vh;
+        }
+
+        .secondSection h1 {
+            font-size: 1.9rem;
+        }
+
+        .secondSection .box {
+            background: white;
+            height: 2px;
+            width: 80vw;
+            margin: 56px 0;
+            display: flex;
+
+        }
+
+        .secondSection .vertical {
+            height: 93px;
+            width: 1px;
+            background-color: white;
+            margin: 0 100px;
+
+        }
+
+        .image-top {
+            width: 30px;
+            position: relative;
+            top: -35px;
+            left: -14px;
+
+        }
+
+        .vertical-title {
+            position: relative;
+            width: 150px;
+            top: 75px;
+
+        }
+
+        .vertical-desc {
+            position: relative;
+            top: 86px;
+            width: 150px;
+            color: gray;
+            font-size: 9px;
+        }
+
+        footer {
+            background-color: #0e0e1e;
+            /* height: 233px; */
+
+        }
+
+        .footer>div {
+            width: 172px;
+        }
+
+        .footer {
+            display: flex;
+            padding: 23px 122px;
+            justify-content: space-evenly;
+
+        }
+
+        .footer ul li {
+            list-style: none;
+
+
+        }
+
+        .footer ul a {
+            list-style: none;
+            text-decoration: none;
+            color: white;
+
+        }
+
+        footer .footer-rights {
+            text-align: center;
+            color: gray;
+            /* font-size: 12px; */
+            padding: 12px;
+            margin-top: 23px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Vivek's Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About</a></li>
+                    <li><a href="/">Services</a></li>
+                    <li><a href="/">Projects</a></li>
+                    <li><a href="/">Contact me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="firstSection">
+            <div class="leftSection">
+                Hi, my name is <span class="purple">Vivek</span>
+                <div>and i am a passionate</div>
+                <div>Web Developer</div>
+                <span id="element"></span>
+
+                <div class="buttons">
+                    <button class="btn">Download Resume</button>
+                    <button class="btn">Visit GitHub</button>
+                </div>
+
+            </div>
+            <div class="rightSection">
+                <img src="./assets/bg.webp" alt="its png image">
+            </div>
+        </section>
+        <hr>
+        <section class="secondSection">
+            <span class="text-gray">What I have done so far</span>
+            <h1>Work Experience</h1>
+            <div class="box">
+                <div class="vertical">
+                    <img class="image-top" src="./assets/html.webp" alt="">
+                    <div class="vertical-title">
+                        HTML Developer (2010-2012)
+                    </div>
+                    <div class="vertical-desc">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam assumenda voluptatem vel eaque
+                        velit, quibusdam quidem vero nihil repellat tempore, numquam accusamus nulla eos quaerat amet
+                        unde tenetur, nostrum architecto.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="./assets/css.webp" alt="">
+                    <div class="vertical-title">
+                        CSS Developer (2012-2014)
+                    </div>
+                    <div class="vertical-desc">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam assumenda voluptatem vel eaque
+                        velit, quibusdam quidem vero nihil repellat tempore, numquam accusamus nulla eos quaerat amet
+                        unde tenetur, nostrum architecto.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="./assets/js.webp" alt="">
+                    <div class="vertical-title">
+                        JavaScript Developer (2014-2016)
+                    </div>
+                    <div class="vertical-desc">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam assumenda voluptatem vel eaque
+                        velit, quibusdam quidem vero nihil repellat tempore, numquam accusamus nulla eos quaerat amet
+                        unde tenetur, nostrum architecto.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="./assets/python.webp" alt="">
+                    <div class="vertical-title">
+                        Python Developer (2016-2018)
+                    </div>
+                    <div class="vertical-desc">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam assumenda voluptatem vel eaque
+                        velit, quibusdam quidem vero nihil repellat tempore, numquam accusamus nulla eos quaerat amet
+                        unde tenetur, nostrum architecto.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="./assets/java.webp" alt="">
+                    <div class="vertical-title">
+                        Java Developer (2018-2020)
+                    </div>
+                    <div class="vertical-desc">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam assumenda voluptatem vel eaque
+                        velit, quibusdam quidem vero nihil repellat tempore, numquam accusamus nulla eos quaerat amet
+                        unde tenetur, nostrum architecto.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="./assets/c++.webp" alt="">
+                    <div class="vertical-title">
+                        C++ Developer (2020-2022)
+                    </div>
+                    <div class="vertical-desc">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam assumenda voluptatem vel eaque
+                        velit, quibusdam quidem vero nihil repellat tempore, numquam accusamus nulla eos quaerat amet
+                        unde tenetur, nostrum architecto.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer">
+            <div class="footer-first">
+                <h3>Vivek's Developer Portfolio</h3>
+            </div>
+            <div class="footer-first">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About</a></li>
+                    <li><a href="/">Services</a></li>
+                    <li><a href="/">Contact</a></li>
+                </ul>
+
+            </div>
+            <div class="footer-second">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About</a></li>
+                    <li><a href="/">Services</a></li>
+                    <li><a href="/">Contact</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-third">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About</a></li>
+                    <li><a href="/">Services</a></li>
+                    <li><a href="/">Contact</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+        <div class="footer-rights">
+            copyright © viveksportfolio.com | All right reserved
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Web Developer', 'Web Designer', 'video editor.'],
+            typeSpeed: 90,
+        });
+    </script>
+
+</body>
+
+</html>
